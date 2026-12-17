@@ -1,5 +1,5 @@
-
-name:.github/workflows/build.yml
+YAML
+name: Build Sky Glass Android TV Kernel
 
 on:
   workflow_dispatch:
